@@ -44,4 +44,4 @@ Aujourd'hui, la batterie représente **40 à 60 % du prix d'un véhicule électr
 ---
 
 ## 📜 License
-Released under **CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P-2.0)** — Free to use, modify, manufacture, and commercialize by anyone.
+Released under **The Unlicence** — Free to use, modify, manufacture, and commercialize by anyone.
